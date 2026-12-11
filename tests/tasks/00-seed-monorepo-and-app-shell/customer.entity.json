@@ -1,0 +1,17 @@
+{
+  "_comment": "Metadata v0 example used by task 00. Loading this file must create a table, CRUD API endpoints, a list view and a form with no hand-written code for Customer.",
+  "name": "Customer",
+  "label": "Customer",
+  "module": "Sales",
+  "titleField": "customer_name",
+  "fields": [
+    { "name": "customer_name", "label": "Customer name", "type": "text", "required": true, "maxLength": 140 },
+    { "name": "email", "label": "Email", "type": "text", "format": "email" },
+    { "name": "customer_type", "label": "Type", "type": "select", "options": ["Company", "Individual"], "default": "Company" },
+    { "name": "credit_limit", "label": "Credit limit", "type": "money", "default": 0 },
+    { "name": "is_active", "label": "Active", "type": "boolean", "default": true },
+    { "name": "since", "label": "Customer since", "type": "date" },
+    { "name": "notes", "label": "Notes", "type": "longtext" }
+  ],
+  "listView": { "columns": ["customer_name", "customer_type", "credit_limit", "is_active"], "defaultSort": "customer_name asc" }
+}

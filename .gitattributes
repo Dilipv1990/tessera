@@ -1,0 +1,4 @@
+# Keep LF line endings everywhere: this repo runs on Linux.
+* text=auto eol=lf
+*.png binary
+*.ttf binary

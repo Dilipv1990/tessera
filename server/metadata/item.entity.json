@@ -1,0 +1,15 @@
+{
+  "_comment": "Second metadata v0 example. Proves the engine is generic: adding this file must give a working Item screen after a server restart.",
+  "name": "Item",
+  "label": "Item",
+  "module": "Stock",
+  "titleField": "item_name",
+  "fields": [
+    { "name": "item_code", "label": "Item code", "type": "text", "required": true, "unique": true, "maxLength": 40 },
+    { "name": "item_name", "label": "Item name", "type": "text", "required": true },
+    { "name": "unit", "label": "Unit", "type": "select", "options": ["Each", "Box", "Kg", "Hour"], "default": "Each" },
+    { "name": "standard_price", "label": "Standard price", "type": "money" },
+    { "name": "is_stock_item", "label": "Maintain stock", "type": "boolean", "default": true }
+  ],
+  "listView": { "columns": ["item_code", "item_name", "unit", "standard_price"], "defaultSort": "item_code asc" }
+}
